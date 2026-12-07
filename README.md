@@ -45,3 +45,5 @@ Export JSONL with the URL, source, capture date, HTTP status, and MIME type.
 Use `-h` to see all the available options.
 
 Logs go to stderr. Failed runs return a nonzero exit code and may leave incomplete output.
+
+Inspired by [tomnomnom/waybackurls](https://github.com/tomnomnom/waybackurls).
